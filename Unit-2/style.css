@@ -1,0 +1,59 @@
+
+body {
+    font-family: Arial;
+    background-color: #f5f5f5;
+    margin: 30px;
+}
+
+h1 {
+    text-align: center;
+    color: darkblue;
+}
+
+form {
+    width: 80%;
+    margin: auto;
+}
+
+fieldset {
+    padding: 20px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    background-color: white;
+}
+
+legend {
+    color: darkblue;
+    font-weight: bold;
+}
+
+label {
+    display: inline-block;
+    width: 150px;
+    margin: 10px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="date"],
+input[type="number"],
+input[type="tel"],
+select,
+textarea {
+    width: 300px;
+    padding: 10px;
+    margin: 8px;
+}
+
+button {
+    padding: 10px 25px;
+    background-color: green;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button[type="reset"] {
+    background-color: red;
+}

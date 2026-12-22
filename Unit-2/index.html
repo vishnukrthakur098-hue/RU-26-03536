@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Kheelo Bharat</h1>
+    <p>To all students of RISU, our college is conducting a big sports event. To take part in it fill the form</p>
+
+    <h1><b>Student Registration Form</b></h1>
+
+    <form>
+
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <label>Name:</label>
+            <input type="text" required><br>
+
+            <label>Email:</label>
+            <input type="email" required><br>
+
+            <label>ERP_ID:</label>
+            <input type="text" required><br>
+
+            <label>Date of Birth:</label>
+            <input type="date" required><br>
+
+            <label>Gender:</label>
+            <input type="radio" name="gender"> Male
+            <input type="radio" name="gender"> Female
+
+            <br><br>
+
+            <label>Sport:</label>
+            <input type="checkbox"> Football
+            <input type="checkbox"> Cricket
+            <input type="checkbox"> Badminton
+            <input type="checkbox"> Kabaddi
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Course Information</legend>
+
+            <label>Select Course:</label>
+            <select required>
+                <option value="">Select Course</option>
+                <option>BCA</option>
+                <option>MCA</option>
+                <option>B.Tech</option>
+                <option>BBA</option>
+                <option>MBA</option>
+            </select>
+
+            <br><br>
+
+            <label>Age:</label>
+            <input type="number" required><br>
+
+            <label>Phone:</label>
+            <input type="tel" required>
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Address</legend>
+
+            <label>Address:</label>
+            <textarea rows="4"></textarea>
+
+        </fieldset>
+
+        <br>
+
+        <input type="checkbox" required>
+        I accept the terms and conditions.
+
+        <br><br>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+
+    </form>
+
+</body>
+</html>
